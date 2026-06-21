@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "My Custom New Tab",
+  "version": "1.0.0",
+  "description": "Кастомная страница новой вкладки с виджетами",
+  "icons": {
+    "48": "icons/icon48.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Настройки новой вкладки"
+  },
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "permissions": ["storage"]
+}
